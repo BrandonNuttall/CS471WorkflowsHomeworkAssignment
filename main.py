@@ -3,3 +3,6 @@ def foo():
 
 def foo2():
   print("bar")
+
+def foo3():
+  print("bar")
